@@ -5,6 +5,9 @@ A project developed by the University of Cincinnati Rocketry Club to create a Bo
 ![DSC06829](https://github.com/user-attachments/assets/95dc577c-87c9-4418-a1ba-0a8d518f72cb)
 Harty Darty reached apogee at 9,241ft, reaching Mach 1.03 with 27 Gs of force. Great turnout for the entire project and all those who participated! Team lead by Project Manager [Sam Theil](https://www.linkedin.com/in/sam-theil/), Avionics Lead [Jesse Dominguez](https://www.linkedin.com/in/jdz29/), and Structures Lead [Evan Langenderfer](https://www.linkedin.com/in/evan-langenderfer/). Check out their LinkedIns to see the amazing projects they have been up to!
 
+## YouTube Link
+https://www.youtube.com/watch?v=EhZOaHPUpec 
+
 # Goals
 Create a fully functional avionics bay within scope, with primary features including data logging, apogee detection, reading sensors and continuity, as well as working with pyrotechnics. 
 ## High Priority Items
